@@ -1,0 +1,113 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f7f4;
+    color:#333
+}
+header{
+    background-color: #cdb4db;
+    color:#fff;
+    padding: 40px 20px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 10px 0;
+}
+nav li {
+    margin: 0 20px;
+}
+nav a {
+    text-decoration: none;
+    color:#6d597a;
+    font-weight: bold;
+}
+main{
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+.featured-article{
+    background-color: #fff;
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 5px solid #cdb4db;
+    border-radius: 8px;
+}
+.table-section table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+.table-section th, .table-section td{
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+.table-section th{
+    background: #fff;
+    color: white;
+}
+.form-section{
+    background-color: #f9f6f5;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.form-section h2 {
+    color:#4b3c39;
+    font-size: 1.6em;
+    margin-bottom: 10px;
+}
+.form-section p{
+    color:#5f4e4a;
+    font-size: 1em;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+label{
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color:#4b3c39;
+}
+input[type="text"], 
+select,
+ textarea{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1em;
+}
+textarea{
+    resize: vertical;
+    min-height: 80px;
+}
+input[type="submit"]{
+    background-color: #d4b1a7;
+    color:white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+input[type="submit"]:hover{
+    background-color: #b56576;
+}
+footer{
+    text-align: center;
+    background-color: #ffe5ec;
+    padding: 15px 0;
+    color:#6d597a;
+    margin-top: 30px;
+}
